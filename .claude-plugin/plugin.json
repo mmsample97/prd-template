@@ -1,0 +1,26 @@
+{
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "description": "Turns an app idea into a build-ready PRD in plain words, screen by screen, with business rules, user roles, data, scope, and a missing-screens check. The plan is a draft for owner approval; nothing is built or published.",
+  "displayName": "PRD Template",
+  "documentationUrl": "https://github.com/mmsample97/prd-template",
+  "homepage": "https://github.com/mmsample97/prd-template",
+  "keywords": [
+    "prd",
+    "product-requirements",
+    "app-idea",
+    "planning",
+    "product",
+    "template",
+    "screens",
+    "business-rules"
+  ],
+  "license": "MIT",
+  "name": "m97-prd-template",
+  "repository": "https://github.com/mmsample97/prd-template",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/prd-template#data-handling",
+  "supportUrl": "https://github.com/mmsample97/prd-template/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/prd-template/blob/main/LICENSE"
+}
